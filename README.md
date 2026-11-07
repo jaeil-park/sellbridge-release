@@ -28,7 +28,7 @@
 **추가 정보 → 실행** 을 누르면 설치됩니다. 설치파일은 아래 SHA-256 값으로 위·변조 여부를 확인할 수 있습니다(각 릴리스 설명에 기재).
 
 ```powershell
-Get-FileHash .\SellBridge_0.1.22_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\SellBridge_0.1.23_x64-setup.exe -Algorithm SHA256
 ```
 
 ## 개인정보
